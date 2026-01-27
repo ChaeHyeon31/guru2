@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:background="#FFFFFF">
+
+    <View
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:background="#6B84A6" />
+
+    <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+        <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="30dp">
+
+            <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="이메일과 비밀번호를\n입력해주세요"
+                    android:textSize="22sp"
+                    android:textColor="#2B2F38"
+                    android:textStyle="bold"
+                    android:lineSpacingExtra="8dp"
+                    android:layout_marginBottom="40dp"/>
+
+            <TextView
+                    android:text="이메일"
+                    android:textSize="14sp"
+                    android:textColor="#6B84A6"
+                    android:textStyle="bold"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="10dp"
+                    android:layout_marginBottom="8dp"/>
+
+            <EditText
+                    android:id="@+id/etEmail"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:hint="example@email.com"
+                    android:inputType="textEmailAddress"
+                    android:paddingHorizontal="20dp"
+                    android:background="@drawable/bg_input_field"
+                    android:textSize="14sp"
+                    android:layout_marginBottom="24dp"/>
+
+            <TextView
+                    android:text="비밀번호"
+                    android:textSize="14sp"
+                    android:textColor="#6B84A6"
+                    android:textStyle="bold"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="10dp"
+                    android:layout_marginBottom="8dp"/>
+
+            <EditText
+                    android:id="@+id/etPassword"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:hint="비밀번호를 입력하세요"
+                    android:inputType="textPassword"
+                    android:paddingHorizontal="20dp"
+                    android:background="@drawable/bg_input_field"
+                    android:textSize="14sp"
+                    android:layout_marginBottom="24dp"/>
+
+            <TextView
+                    android:text="비밀번호 확인"
+                    android:textSize="14sp"
+                    android:textColor="#6B84A6"
+                    android:textStyle="bold"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="10dp"
+                    android:layout_marginBottom="8dp"/>
+
+            <EditText
+                    android:id="@+id/etPassword2"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:hint="한 번 더 입력하세요"
+                    android:inputType="textPassword"
+                    android:paddingHorizontal="20dp"
+                    android:background="@drawable/bg_input_field"
+                    android:textSize="14sp" />
+
+            <TextView
+                    android:id="@+id/tvError"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textColor="#B00020"
+                    android:textSize="12sp"
+                    android:visibility="gone"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginStart="10dp"/>
+
+            <Button
+                    android:id="@+id/btnNext"
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:layout_marginTop="40dp"
+                    android:backgroundTint="#8BB8FF"
+                    android:text="회원가입"
+                    android:textColor="#FFFFFF"
+                    android:textStyle="bold"
+                    android:textSize="16sp"
+                    android:stateListAnimator="@null" />
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

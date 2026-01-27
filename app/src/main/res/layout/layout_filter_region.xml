@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="500dp"
+    android:orientation="vertical"
+    android:background="@drawable/bg_input_field"
+    android:backgroundTint="#FFFFFF"
+    android:padding="24dp">
+
+    <View
+        android:layout_width="40dp"
+        android:layout_height="4dp"
+        android:layout_gravity="center"
+        android:background="#D5DBE4"
+        android:layout_marginBottom="20dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="지역 선택"
+        android:textSize="20sp"
+        android:textColor="#2B2F38"
+        android:textStyle="bold"
+        android:layout_marginBottom="16dp"/>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#F5F7FA" />
+
+    <ListView
+        android:id="@+id/lvRegions"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:divider="#F5F7FA"
+        android:dividerHeight="1dp"
+        android:scrollbars="none"
+        android:layout_marginTop="8dp" />
+
+</LinearLayout>
